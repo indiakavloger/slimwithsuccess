@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slim With Success | Madhu Tiwari – Weight Loss & Nutrition Coach</title>
+<meta name="description" content="Lost 18kg post-delivery. 10+ years in weight management. 5000+ success stories worldwide. Start your transformation with Madhu Tiwari today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --sage: #6B8F71;
+    --sage-light: #A8C5A0;
+    --sage-pale: #EDF4EE;
+    --cream: #FBF8F3;
+    --warm-white: #FFFEF9;
+    --dark: #1C2B1E;
+    --mid: #3D5240;
+    --text: #2E3B30;
+    --muted: #6E7D6F;
+    --accent: #C8860A;
+    --accent-light: #F5DFA0;
+    --coral: #D4724A;
+    --border: #D5E4D6;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --radius: 16px;
+    --radius-sm: 8px;
+    --shadow: 0 4px 24px rgba(28,43,30,0.10);
+    --shadow-lg: 0 12px 48px rgba(28,43,30,0.14);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(251,248,243,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    height: 68px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--dark);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+  .nav-logo span { color: var(--sage); }
+  .nav-links {
+    display: flex; gap: 2rem; list-style: none;
+    align-items: center;
+  }
+  .nav-links a {
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--dark); }
+  .nav-cta {
+    background: var(--dark);
+    color: #fff !important;
+    padding: 10px 22px;
+    border-radius: 50px;
+    transition: background .2s, transform .15s !important;
+  }
+  .nav-cta:hover { background: var(--sage) !important; transform: translateY(-1px); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; border: none; background: none; padding: 4px; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--dark); border-radius: 2px; transition: all .3s; }
+  .mobile-menu { display: none; position: fixed; top: 68px; left: 0; right: 0; background: var(--warm-white); border-bottom: 1px solid var(--border); padding: 1.5rem 2rem; z-index: 99; }
+  .mobile-menu.open { display: flex; flex-direction: column; gap: 1rem; }
+  .mobile-menu a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  .mobile-menu a:last-child { border: none; }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1160px; margin: 0 auto; }
+
+  /* ===== HERO ===== */
+  #hero {
+    min-height: 100vh;
+    padding: 0;
+    display: flex; align-items: center;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg-blob {
+    position: absolute; top: -120px; right: -180px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, #A8C5A030 0%, transparent 70%);
+    border-radius: 50%; pointer-events: none;
+  }
+  .hero-bg-blob2 {
+    position: absolute; bottom: -80px; left: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, #C8860A18 0%, transparent 70%);
+    border-radius: 50%; pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1160px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+    padding: 7rem 2rem 4rem;
+    width: 100%;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 50px;
+    margin-bottom: 1.2rem;
+  }
+  .hero-badge::before { content: '🔥'; font-size: 0.9em; }
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 700; line-height: 1.15;
+    color: var(--dark);
+    letter-spacing: -0.03em;
+    margin-bottom: 1.4rem;
+  }
+  .hero-title em { font-style: italic; color: var(--sage); }
+  .hero-subtitle {
+    font-size: 1.1rem; color: var(--muted);
+    max-width: 480px; margin-bottom: 2rem;
+    font-weight: 400; line-height: 1.75;
+  }
+  .hero-stats {
+    display: flex; gap: 2rem; margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+  .hero-stat { }
+  .hero-stat-num {
+    font-family: var(--font-display);
+    font-size: 2rem; font-weight: 700;
+    color: var(--dark); line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 0.78rem; color: var(--muted);
+    font-weight: 500; margin-top: 2px;
+  }
+  .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--dark); color: #fff;
+    padding: 14px 32px; border-radius: 50px;
+    text-decoration: none; font-weight: 600;
+    font-size: 0.95rem; letter-spacing: 0.01em;
+    transition: all .2s; display: inline-block;
+    border: 2px solid var(--dark);
+  }
+  .btn-primary:hover { background: var(--sage); border-color: var(--sage); transform: translateY(-2px); }
+  .btn-secondary {
+    background: transparent; color: var(--dark);
+    padding: 14px 32px; border-radius: 50px;
+    text-decoration: none; font-weight: 600;
+    font-size: 0.95rem; border: 2px solid var(--border);
+    transition: all .2s; display: inline-block;
+  }
+  .btn-secondary:hover { border-color: var(--dark); transform: translateY(-2px); }
+
+  .hero-visual {
+    position: relative;
+    display: flex; justify-content: center; align-items: center;
+  }
+  .hero-card-main {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    max-width: 380px;
+    position: relative;
+  }
+  .hero-avatar {
+    width: 80px; height: 80px;
+    background: linear-gradient(135deg, var(--sage), var(--sage-light));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display);
+    font-size: 2rem; color: #fff; font-weight: 700;
+    margin-bottom: 1rem;
+    border: 4px solid var(--cream);
+    box-shadow: 0 0 0 4px var(--sage-light);
+  }
+  .hero-card-name {
+    font-family: var(--font-display);
+    font-size: 1.5rem; font-weight: 700;
+    color: var(--dark); margin-bottom: .2rem;
+  }
+  .hero-card-title { font-size: 0.85rem; color: var(--sage); font-weight: 600; margin-bottom: 1.2rem; }
+  .hero-card-divider { height: 1px; background: var(--border); margin: 1rem 0; }
+  .hero-card-fact { font-size: 0.875rem; color: var(--text); display: flex; gap: 10px; align-items: flex-start; margin-bottom: .7rem; }
+  .hero-card-fact-icon { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+  .hero-float-badge {
+    position: absolute; top: -18px; right: -18px;
+    background: var(--accent); color: #fff;
+    padding: 10px 14px; border-radius: 14px;
+    font-size: 0.8rem; font-weight: 700;
+    box-shadow: 0 4px 16px rgba(200,134,10,.35);
+    text-align: center; line-height: 1.3;
+  }
+  .hero-float-badge strong { display: block; font-size: 1.2rem; }
+  .hero-float-badge2 {
+    position: absolute; bottom: -18px; left: -18px;
+    background: var(--warm-white); border: 1px solid var(--border);
+    padding: 12px 16px; border-radius: 14px;
+    font-size: 0.78rem; color: var(--text);
+    box-shadow: var(--shadow);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .pulse-dot {
+    width: 8px; height: 8px; background: #4CAF50;
+    border-radius: 50%; animation: pulse 2s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.4)} }
+
+  /* ===== TRUST STRIP ===== */
+  .trust-strip {
+    background: var(--dark);
+    padding: 1.5rem 2rem;
+    overflow: hidden;
+  }
+  .trust-strip-inner {
+    display: flex; gap: 3rem;
+    align-items: center;
+    animation: scroll-x 25s linear infinite;
+    width: max-content;
+  }
+  @keyframes scroll-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .trust-item {
+    display: flex; align-items: center; gap: 10px;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.85rem; font-weight: 500;
+    white-space: nowrap;
+  }
+  .trust-item-icon { font-size: 1.1rem; }
+  .trust-sep { width: 4px; height: 4px; background: var(--sage-light); border-radius: 50%; flex-shrink: 0; }
+
+  /* ===== STORY / ABOUT ===== */
+  #about { background: var(--warm-white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .about-tag {
+    font-size: 0.78rem; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--sage); margin-bottom: .8rem;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 700; line-height: 1.2;
+    color: var(--dark); letter-spacing: -0.02em;
+    margin-bottom: 1.2rem;
+  }
+  .section-title em { font-style: italic; color: var(--sage); }
+  .section-body { font-size: 1rem; color: var(--muted); line-height: 1.85; margin-bottom: 1.2rem; }
+  .about-visual {
+    background: var(--sage-pale);
+    border-radius: 24px; padding: 2.5rem;
+    position: relative; overflow: hidden;
+  }
+  .about-visual::before {
+    content: '';
+    position: absolute; top: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: var(--sage-light);
+    border-radius: 50%; opacity: .3;
+  }
+  .about-quote-mark {
+    font-family: var(--font-display);
+    font-size: 5rem; color: var(--sage-light);
+    line-height: .8; margin-bottom: .5rem;
+  }
+  .about-quote {
+    font-family: var(--font-display);
+    font-size: 1.25rem; font-style: italic;
+    color: var(--dark); line-height: 1.55;
+    margin-bottom: 1.2rem;
+  }
+  .about-quote-author { font-size: 0.85rem; font-weight: 600; color: var(--sage); }
+  .about-milestones {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 1rem; margin-top: 1.5rem;
+  }
+  .milestone-card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius-sm); padding: 1rem 1.2rem;
+  }
+  .milestone-num {
+    font-family: var(--font-display);
+    font-size: 1.7rem; font-weight: 700;
+    color: var(--sage); line-height: 1;
+  }
+  .milestone-label { font-size: 0.8rem; color: var(--muted); margin-top: 3px; }
+
+  /* ===== SERVICES ===== */
+  #services { background: var(--cream); }
+  .section-header { text-align: center; max-width: 600px; margin: 0 auto 3.5rem; }
+  .section-header .section-body { margin-bottom: 0; }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 2rem;
+    transition: transform .2s, box-shadow .2s;
+    position: relative; overflow: hidden;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .service-card::after {
+    content: ''; position: absolute;
+    bottom: 0; left: 0; right: 0; height: 3px;
+    background: var(--sage); opacity: 0;
+    transition: opacity .2s;
+  }
+  .service-card:hover::after { opacity: 1; }
+  .service-icon {
+    font-size: 2rem; margin-bottom: 1rem; display: block;
+  }
+  .service-name {
+    font-family: var(--font-display);
+    font-size: 1.2rem; font-weight: 700;
+    color: var(--dark); margin-bottom: .5rem;
+  }
+  .service-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+
+  /* ===== HOW IT WORKS ===== */
+  #how { background: var(--dark); }
+  #how .section-title { color: #fff; }
+  #how .section-body { color: rgba(255,255,255,.65); }
+  #how .about-tag { color: var(--sage-light); }
+  .steps-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem; margin-top: 3.5rem;
+  }
+  .step-card {
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: var(--radius); padding: 2rem;
+    position: relative;
+  }
+  .step-num {
+    font-family: var(--font-display);
+    font-size: 3rem; font-weight: 700;
+    color: var(--sage-light); opacity: .4;
+    line-height: 1; margin-bottom: .8rem;
+  }
+  .step-title {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 600;
+    color: #fff; margin-bottom: .5rem;
+  }
+  .step-desc { font-size: 0.875rem; color: rgba(255,255,255,.6); line-height: 1.7; }
+  .step-icon { font-size: 1.5rem; margin-bottom: .8rem; }
+
+  /* ===== TESTIMONIALS ===== */
+  #testimonials { background: var(--sage-pale); }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .testimonial-card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.75rem;
+    transition: transform .2s;
+  }
+  .testimonial-card:hover { transform: translateY(-3px); }
+  .stars { color: var(--accent); font-size: 1rem; margin-bottom: 1rem; letter-spacing: 2px; }
+  .testimonial-text {
+    font-size: 0.925rem; color: var(--text);
+    line-height: 1.75; margin-bottom: 1.2rem;
+    font-style: italic;
+  }
+  .testimonial-author { display: flex; align-items: center; gap: 10px; }
+  .testimonial-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--sage), var(--sage-light));
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 0.85rem; color: #fff;
+    flex-shrink: 0;
+  }
+  .testimonial-name { font-size: 0.875rem; font-weight: 600; color: var(--dark); }
+  .testimonial-detail { font-size: 0.78rem; color: var(--muted); }
+  .transformation-tag {
+    display: inline-block;
+    background: var(--accent-light); color: var(--accent);
+    font-size: 0.72rem; font-weight: 700;
+    padding: 3px 10px; border-radius: 50px;
+    letter-spacing: 0.04em; margin-bottom: .8rem;
+  }
+
+  /* ===== CTA SECTION ===== */
+  #cta {
+    background: var(--sage);
+    padding: 5rem 2rem;
+    text-align: center;
+  }
+  #cta .section-title { color: #fff; }
+  #cta .section-body { color: rgba(255,255,255,.8); max-width: 500px; margin: 0 auto 2rem; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-white {
+    background: #fff; color: var(--sage);
+    padding: 14px 36px; border-radius: 50px;
+    text-decoration: none; font-weight: 700;
+    font-size: 0.95rem; transition: all .2s;
+    display: inline-block;
+  }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+  .btn-outline-white {
+    background: transparent; color: #fff;
+    padding: 14px 36px; border-radius: 50px;
+    text-decoration: none; font-weight: 700;
+    font-size: 0.95rem; border: 2px solid rgba(255,255,255,.6);
+    transition: all .2s; display: inline-block;
+  }
+  .btn-outline-white:hover { background: rgba(255,255,255,.1); border-color: #fff; transform: translateY(-2px); }
+
+  /* ===== BOOKING FORM ===== */
+  #book { background: var(--warm-white); }
+  .book-grid {
+    display: grid; grid-template-columns: 1fr 1.4fr;
+    gap: 4rem; align-items: start;
+  }
+  .book-info { }
+  .book-contact-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    margin-bottom: 1.2rem;
+  }
+  .book-contact-icon {
+    width: 42px; height: 42px; border-radius: 10px;
+    background: var(--sage-pale);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .book-contact-label { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+  .book-contact-value { font-size: 0.925rem; font-weight: 600; color: var(--dark); }
+  .form-card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: 20px; padding: 2.5rem;
+    box-shadow: var(--shadow);
+  }
+  .form-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem; font-weight: 700;
+    color: var(--dark); margin-bottom: 1.5rem;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label {
+    display: block; font-size: 0.82rem;
+    font-weight: 600; color: var(--text);
+    margin-bottom: 6px; letter-spacing: 0.01em;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%; padding: 12px 14px;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-family: var(--font-body); font-size: 0.9rem;
+    color: var(--text); background: #fafafa;
+    transition: border-color .2s, background .2s;
+    outline: none; appearance: none;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--sage); background: #fff;
+    box-shadow: 0 0 0 3px rgba(107,143,113,.15);
+  }
+  .form-group textarea { resize: vertical; min-height: 90px; }
+  .form-submit {
+    width: 100%; padding: 14px;
+    background: var(--dark); color: #fff;
+    border: none; border-radius: 50px;
+    font-family: var(--font-body); font-size: 1rem;
+    font-weight: 700; cursor: pointer;
+    transition: background .2s, transform .15s;
+    margin-top: .5rem;
+  }
+  .form-submit:hover { background: var(--sage); transform: translateY(-1px); }
+  .form-success {
+    display: none; text-align: center; padding: 2rem;
+    background: var(--sage-pale); border-radius: var(--radius-sm);
+  }
+  .form-success h3 { font-family: var(--font-display); color: var(--dark); margin-bottom: .5rem; }
+  .form-success p { font-size: 0.9rem; color: var(--muted); }
+
+  /* ===== FAQ ===== */
+  #faq { background: var(--cream); }
+  .faq-list { max-width: 720px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .faq-q {
+    width: 100%; background: none; border: none;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.25rem 0; cursor: pointer;
+    font-family: var(--font-body); font-size: 1rem;
+    font-weight: 600; color: var(--dark);
+    text-align: left;
+  }
+  .faq-q span { font-size: 1.3rem; transition: transform .3s; color: var(--sage); }
+  .faq-item.open .faq-q span { transform: rotate(45deg); }
+  .faq-a {
+    max-height: 0; overflow: hidden;
+    transition: max-height .35s ease, padding .35s ease;
+    font-size: 0.925rem; color: var(--muted); line-height: 1.75;
+  }
+  .faq-item.open .faq-a { max-height: 500px; padding-bottom: 1.25rem; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--dark); color: rgba(255,255,255,.7);
+    padding: 4rem 2rem 2rem;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem; max-width: 1160px; margin: 0 auto 3rem;
+  }
+  .footer-brand-name {
+    font-family: var(--font-display);
+    font-size: 1.4rem; font-weight: 700;
+    color: #fff; margin-bottom: .8rem;
+  }
+  .footer-brand-name span { color: var(--sage-light); }
+  .footer-tagline { font-size: 0.875rem; line-height: 1.7; margin-bottom: 1.5rem; }
+  .footer-social { display: flex; gap: .75rem; }
+  .social-btn {
+    width: 38px; height: 38px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,.7); text-decoration: none; font-size: 0.9rem;
+    transition: all .2s;
+  }
+  .social-btn:hover { background: var(--sage); border-color: var(--sage); color: #fff; }
+  .footer-col h4 {
+    font-size: 0.82rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,.4); margin-bottom: 1rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: .6rem; }
+  .footer-col a {
+    color: rgba(255,255,255,.65); text-decoration: none;
+    font-size: 0.9rem; transition: color .2s;
+  }
+  .footer-col a:hover { color: #fff; }
+  .footer-bottom {
+    max-width: 1160px; margin: 0 auto;
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+    font-size: 0.82rem; color: rgba(255,255,255,.4);
+  }
+  .footer-bottom a { color: rgba(255,255,255,.55); text-decoration: none; }
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .whatsapp-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 200;
+    background: #25D366; color: #fff;
+    width: 58px; height: 58px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem; text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,.4);
+    transition: transform .2s;
+    animation: float-up 3s ease-in-out infinite;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); }
+  @keyframes float-up { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+
+  /* ===== ANIMATIONS ===== */
+  .fade-in {
+    opacity: 0; transform: translateY(28px);
+    transition: opacity .65s ease, transform .65s ease;
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+  .fade-in-delay { transition-delay: .15s !important; }
+  .fade-in-delay2 { transition-delay: .3s !important; }
+  .fade-in-delay3 { transition-delay: .45s !important; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 6rem 2rem 3rem; gap: 2.5rem; }
+    .hero-visual { order: -1; }
+    .hero-card-main { max-width: 340px; }
+    .about-grid, .book-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid > :first-child { grid-column: 1/-1; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .hero-stats { gap: 1.2rem; }
+    .about-milestones { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    section { padding: 4rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Slim<span>With</span>Success</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#testimonials">Stories</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#book" class="nav-cta">Book Free Call</a></li>
+  </ul>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#how" onclick="closeMenu()">How It Works</a>
+  <a href="#testimonials" onclick="closeMenu()">Success Stories</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#book" onclick="closeMenu()">📅 Book Free Call</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-blob"></div>
+  <div class="hero-bg-blob2"></div>
+  <div class="hero-inner">
+    <div class="hero-content fade-in">
+      <div class="hero-badge">10+ Years of Transformations</div>
+      <h1 class="hero-title">
+        Your body can<br>
+        <em>heal itself</em> — with<br>
+        the right food plan
+      </h1>
+      <p class="hero-subtitle">
+        Hi, I'm Madhu Tiwari. I lost 18kg after delivery and I've helped 5000+ clients worldwide do the same — with sustainable nutrition, not starvation.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">5000+</div>
+          <div class="hero-stat-label">Success stories</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">10+</div>
+          <div class="hero-stat-label">Years experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">18kg</div>
+          <div class="hero-stat-label">I lost personally</div>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#book" class="btn-primary">Book Free Consultation</a>
+        <a href="#testimonials" class="btn-secondary">See Stories →</a>
+      </div>
+    </div>
+    <div class="hero-visual fade-in fade-in-delay">
+      <div class="hero-card-main">
+        <div class="hero-float-badge">
+          <strong>18kg</strong> Lost post-delivery
+        </div>
+        <div class="hero-avatar">MT</div>
+        <div class="hero-card-name">Madhu Tiwari</div>
+        <div class="hero-card-title">Weight Management Coach & Nutrition Expert</div>
+        <div class="hero-card-divider"></div>
+        <div class="hero-card-fact">
+          <span class="hero-card-fact-icon">🎓</span>
+          <span>Certified Nutrition & Weight Management Specialist</span>
+        </div>
+        <div class="hero-card-fact">
+          <span class="hero-card-fact-icon">🌍</span>
+          <span>Helping clients across India, UAE & worldwide</span>
+        </div>
+        <div class="hero-card-fact">
+          <span class="hero-card-fact-icon">💬</span>
+          <span>Online consultations available 7 days a week</span>
+        </div>
+        <div class="hero-float-badge2">
+          <div class="pulse-dot"></div>
+          <span>Now accepting new clients</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-strip-inner">
+    <div class="trust-item"><span class="trust-item-icon">🔥</span> 5000+ Transformations</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">🌿</span> Sustainable Nutrition Plans</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">⭐</span> 10+ Years Experience</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">👶</span> Postpartum Weight Loss Specialist</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">📱</span> Online & Offline Coaching</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">💚</span> Hormone-Friendly Diets</div>
+    <div class="trust-sep"></div>
+    <!-- duplicate for seamless loop -->
+    <div class="trust-item"><span class="trust-item-icon">🔥</span> 5000+ Transformations</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">🌿</span> Sustainable Nutrition Plans</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">⭐</span> 10+ Years Experience</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">👶</span> Postpartum Weight Loss Specialist</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">📱</span> Online & Offline Coaching</div>
+    <div class="trust-sep"></div>
+    <div class="trust-item"><span class="trust-item-icon">💚</span> Hormone-Friendly Diets</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="fade-in">
+      <div class="about-tag">My Story</div>
+      <h2 class="section-title">I've been exactly<br><em>where you are</em></h2>
+      <p class="section-body">
+        After delivering my baby, I found myself struggling with 18kg of extra weight. I tried everything — crash diets, skipping meals, exhausting workouts. Nothing worked. Then I went back to the basics: real food, smart nutrition, and understanding how my body truly works.
+      </p>
+      <p class="section-body">
+        That journey gave me not just my body back — it gave me a mission. Today I coach women and men across the globe, using evidence-based nutrition science combined with a deep understanding of Indian food, lifestyle, and hormones.
+      </p>
+      <p class="section-body">
+        No pills. No starvation. No guilt. Just food that heals, habits that stick, and results that last.
+      </p>
+      <div class="about-milestones">
+        <div class="milestone-card">
+          <div class="milestone-num">5000+</div>
+          <div class="milestone-label">Clients worldwide</div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-num">10+</div>
+          <div class="milestone-label">Years in weight management</div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-num">18kg</div>
+          <div class="milestone-label">My own weight loss journey</div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-num">100%</div>
+          <div class="milestone-label">Diet-only, no shortcuts</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual fade-in fade-in-delay">
+      <div class="about-quote-mark">&ldquo;</div>
+      <p class="about-quote">
+        I don't believe in quick fixes. I believe in helping you understand your body so deeply that healthy choices become second nature.
+      </p>
+      <div class="about-quote-author">— Madhu Tiwari, Slim With Success</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="about-tag">What I Offer</div>
+      <h2 class="section-title">Programmes built<br>for <em>your life</em></h2>
+      <p class="section-body">Every plan is personalised — no generic meal charts. Real food, real results, real support.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <span class="service-icon">🏃‍♀️</span>
+        <div class="service-name">Weight Loss Programme</div>
+        <p class="service-desc">Structured, science-backed plans that create a sustainable calorie deficit using real, satisfying Indian meals — no crash dieting.</p>
+      </div>
+      <div class="service-card fade-in fade-in-delay">
+        <span class="service-icon">👶</span>
+        <div class="service-name">Postpartum Weight Loss</div>
+        <p class="service-desc">Specialised plans for new moms that support recovery, hormonal balance, and breastfeeding while helping you reclaim your body.</p>
+      </div>
+      <div class="service-card fade-in fade-in-delay2">
+        <span class="service-icon">🌸</span>
+        <div class="service-name">PCOD / Hormonal Balance</div>
+        <p class="service-desc">Hormone-friendly nutrition plans that target insulin resistance, reduce inflammation and help manage PCOD symptoms naturally.</p>
+      </div>
+      <div class="service-card fade-in">
+        <span class="service-icon">🫀</span>
+        <div class="service-name">Disease & Thyroid Management</div>
+        <p class="service-desc">Targeted nutrition support for thyroid disorders, diabetes, hypertension, and other lifestyle conditions through food-first solutions.</p>
+      </div>
+      <div class="service-card fade-in fade-in-delay">
+        <span class="service-icon">🧘‍♀️</span>
+        <div class="service-name">Lifestyle & Mindset Coaching</div>
+        <p class="service-desc">Beyond diet — building the habits, sleep hygiene, stress management, and mindset shifts that make results permanent.</p>
+      </div>
+      <div class="service-card fade-in fade-in-delay2">
+        <span class="service-icon">📱</span>
+        <div class="service-name">Online Coaching (1-on-1)</div>
+        <p class="service-desc">Weekly check-ins, personalised meal plans, WhatsApp support, and accountability — all from the comfort of your home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="about-tag" style="color: var(--sage-light)">The Process</div>
+      <h2 class="section-title">Simple steps to your <em>transformation</em></h2>
+      <p class="section-body" style="color:rgba(255,255,255,.65)">No overwhelm. A clear, proven path from where you are to where you want to be.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card fade-in">
+        <div class="step-num">01</div>
+        <div class="step-icon">📋</div>
+        <div class="step-title">Free Discovery Call</div>
+        <p class="step-desc">We talk about your goals, lifestyle, medical history, and food preferences to understand exactly what you need.</p>
+      </div>
+      <div class="step-card fade-in fade-in-delay">
+        <div class="step-num">02</div>
+        <div class="step-icon">🧪</div>
+        <div class="step-title">Body & Health Assessment</div>
+        <p class="step-desc">A detailed analysis of your current health markers, eating patterns, and any medical conditions that may affect weight.</p>
+      </div>
+      <div class="step-card fade-in fade-in-delay2">
+        <div class="step-num">03</div>
+        <div class="step-icon">🍱</div>
+        <div class="step-title">Personalised Plan</div>
+        <p class="step-desc">You receive a custom meal plan using your favourite foods, designed around your schedule, culture, and budget.</p>
+      </div>
+      <div class="step-card fade-in fade-in-delay3">
+        <div class="step-num">04</div>
+        <div class="step-icon">🚀</div>
+        <div class="step-title">Ongoing Support & Results</div>
+        <p class="step-desc">Weekly check-ins, plan adjustments, WhatsApp accountability, and community support until you hit your goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="about-tag">Success Stories</div>
+      <h2 class="section-title">Real people, <em>real results</em></h2>
+      <p class="section-body">5000+ transformations and counting — every single one achieved through food and consistency, not shortcuts.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="transformation-tag">−12 kg in 3 months</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I'd tried every diet before finding Madhu. She made me realise I was doing everything wrong. The plan felt effortless — I was eating MORE food, not less, and the weight just melted away."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SP</div>
+          <div>
+            <div class="testimonial-name">Sunita P.</div>
+            <div class="testimonial-detail">Delhi · Postpartum weight loss</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay">
+        <div class="transformation-tag">PCOD under control</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"My PCOD had been affecting my life for years. Within 6 weeks of Madhu's plan my cycles regulated, I lost 8kg, and my energy levels completely changed. She's not just a dietitian — she's a lifesaver."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RG</div>
+          <div>
+            <div class="testimonial-name">Riya G.</div>
+            <div class="testimonial-detail">Mumbai · PCOD & weight loss</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay2">
+        <div class="transformation-tag">−22 kg in 5 months</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"As a busy working dad, I never thought I'd have time for health. Madhu created a plan around my crazy schedule. 22kg down, blood pressure normal, and I feel 10 years younger. Highly recommend!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AK</div>
+          <div>
+            <div class="testimonial-name">Arjun K.</div>
+            <div class="testimonial-detail">Bangalore · Lifestyle transformation</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="transformation-tag">Thyroid managed naturally</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Hypothyroidism made weight loss feel impossible. Madhu understood my condition completely and designed a plan that supported my thyroid. Lost 14kg in 4 months without any extra medication."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">PM</div>
+          <div>
+            <div class="testimonial-name">Priya M.</div>
+            <div class="testimonial-detail">Pune · Thyroid management</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay">
+        <div class="transformation-tag">−18 kg | Post-wedding</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"After my wedding I gained a lot of weight and felt terrible. Madhu was so empathetic and non-judgmental. She helped me lose 18kg and completely shift my relationship with food."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">NS</div>
+          <div>
+            <div class="testimonial-name">Neha S.</div>
+            <div class="testimonial-detail">Chandigarh · Weight management</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay2">
+        <div class="transformation-tag">NRI success story</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I'm based in Dubai and found Madhu on Instagram. Best decision I ever made! Online coaching worked perfectly. Lost 16kg in 4 months. The WhatsApp support made all the difference."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">DV</div>
+          <div>
+            <div class="testimonial-name">Deepa V.</div>
+            <div class="testimonial-detail">Dubai · Online coaching client</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="fade-in">
+      <h2 class="section-title" style="color:#fff; text-align:center;">Ready to start your<br><em style="color:var(--accent-light)">transformation?</em></h2>
+      <p class="section-body" style="color:rgba(255,255,255,.8); text-align:center; max-width:480px; margin: 0 auto 2rem;">
+        Your first consultation is completely free. Let's talk about your goals, your body, and exactly how to get you there.
+      </p>
+      <div class="cta-buttons">
+        <a href="#book" class="btn-white">Book My Free Call</a>
+        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="btn-outline-white">💬 WhatsApp Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section id="book">
+  <div class="container book-grid">
+    <div class="fade-in">
+      <div class="about-tag">Get In Touch</div>
+      <h2 class="section-title">Book your<br><em>free consultation</em></h2>
+      <p class="section-body">
+        Start with a no-pressure, 20-minute call. We'll understand your goals and tell you exactly how we can help — no commitment required.
+      </p>
+      <div class="book-contact-item">
+        <div class="book-contact-icon">📱</div>
+        <div>
+          <div class="book-contact-label">WhatsApp / Call</div>
+          <div class="book-contact-value">DM on Instagram @slimwithsuccess</div>
+        </div>
+      </div>
+      <div class="book-contact-item">
+        <div class="book-contact-icon">📸</div>
+        <div>
+          <div class="book-contact-label">Instagram</div>
+          <div class="book-contact-value">@slimwithsuccess</div>
+        </div>
+      </div>
+      <div class="book-contact-item">
+        <div class="book-contact-icon">🌍</div>
+        <div>
+          <div class="book-contact-label">Serving</div>
+          <div class="book-contact-value">India, UAE, UK & Worldwide Online</div>
+        </div>
+      </div>
+      <div class="book-contact-item">
+        <div class="book-contact-icon">⏰</div>
+        <div>
+          <div class="book-contact-label">Availability</div>
+          <div class="book-contact-value">Mon – Sat, 9am – 7pm IST</div>
+        </div>
+      </div>
+    </div>
+    <div class="fade-in fade-in-delay">
+      <div class="form-card">
+        <div class="form-title">✨ Book Your Free Call</div>
+        <form id="consultForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp *</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Goal *</label>
+              <select required>
+                <option value="">Select your goal</option>
+                <option>Weight Loss</option>
+                <option>Postpartum Weight Loss</option>
+                <option>PCOD / Hormonal Balance</option>
+                <option>Thyroid Management</option>
+                <option>Diabetes Management</option>
+                <option>Overall Lifestyle Improvement</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Location</label>
+              <select>
+                <option value="">Where are you?</option>
+                <option>Delhi / NCR</option>
+                <option>Mumbai</option>
+                <option>Bangalore</option>
+                <option>Chandigarh</option>
+                <option>Dubai / UAE</option>
+                <option>Other India</option>
+                <option>International</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tell me a bit about yourself</label>
+            <textarea placeholder="Any health conditions, how long you've been trying to lose weight, what you've tried before..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Book My Free Consultation →</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div style="font-size:2.5rem; margin-bottom:.5rem;">🎉</div>
+          <h3>You're booked!</h3>
+          <p>Thank you! Madhu will reach out within 24 hours to confirm your free consultation slot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="about-tag">FAQ</div>
+      <h2 class="section-title">Common <em>questions</em></h2>
+    </div>
+    <div class="faq-list fade-in">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How is Slim With Success different from other diet programmes?
+          <span>+</span>
+        </button>
+        <div class="faq-a">Every plan is 100% personalised — no generic charts. Madhu understands Indian food culture, hormonal conditions, and lifestyle constraints. Her own 18kg postpartum weight loss journey means she truly understands what you're going through — this isn't just textbook nutrition.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do I have to give up my favourite foods?
+          <span>+</span>
+        </button>
+        <div class="faq-a">Absolutely not! The whole philosophy is built around sustainable eating. Madhu will work with your food preferences, cultural habits, and even your cravings to create a plan that feels enjoyable, not restrictive. Clients regularly report eating MORE food than before.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How quickly will I see results?
+          <span>+</span>
+        </button>
+        <div class="faq-a">Most clients see changes in energy and bloating within the first week. Visible weight loss typically begins from week 2-3. Safe, sustainable weight loss is 0.5–1kg per week. Many clients lose 8–22kg over a 3–5 month programme — and keep it off permanently.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do you offer online coaching for clients outside India?
+          <span>+</span>
+        </button>
+        <div class="faq-a">Yes! Madhu has clients in Dubai, UK, USA, Canada, and across the globe. All consultations can be done via video call, with WhatsApp support and digital meal plans. International clients are warmly welcome.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can you help with medical conditions like PCOD, thyroid, or diabetes?
+          <span>+</span>
+        </button>
+        <div class="faq-a">Yes — this is a speciality area. Madhu has deep expertise in designing nutrition plans for hormonal conditions, thyroid disorders, insulin resistance, and diabetes. She works alongside your medical team to support your health goals through food.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What does the free consultation include?
+          <span>+</span>
+        </button>
+        <div class="faq-a">The free 20-minute call is a no-pressure conversation where Madhu understands your goals, current lifestyle, medical history, and challenges. She'll tell you what programme would work best for you and answer any questions — no obligation to sign up.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Slim<span>With</span>Success</div>
+      <p class="footer-tagline">Helping you lose weight with food you love — not willpower alone. Real nutrition, real results, real life.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/slimwithsuccess/" target="_blank" class="social-btn" aria-label="Instagram">📸</a>
+        <a href="#" class="social-btn" aria-label="WhatsApp">💬</a>
+        <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#about">About Madhu</a></li>
+        <li><a href="#services">Programmes</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#testimonials">Success Stories</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book">Book a Call</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Specialities</h4>
+      <ul>
+        <li><a href="#services">Weight Loss</a></li>
+        <li><a href="#services">Postpartum Wellness</a></li>
+        <li><a href="#services">PCOD Management</a></li>
+        <li><a href="#services">Thyroid Support</a></li>
+        <li><a href="#services">Diabetes Nutrition</a></li>
+        <li><a href="#services">Online Coaching</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2025 Slim With Success · Madhu Tiwari. All rights reserved.</div>
+    <div>
+      <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="#">Terms</a> &nbsp;·&nbsp;
+      <a href="https://www.instagram.com/slimwithsuccess/" target="_blank">@slimwithsuccess</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="whatsapp-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+  💬
+</a>
+
+<script>
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+
+  // FAQ
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Form submit
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('consultForm').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Smooth nav hide/show
+  let lastY = 0;
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y > 80) {
+      nav.style.transform = y > lastY ? 'translateY(-100%)' : 'translateY(0)';
+    } else {
+      nav.style.transform = 'translateY(0)';
+    }
+    nav.style.transition = 'transform .3s ease';
+    lastY = y;
+  });
+
+  // Close mobile menu on outside click
+  document.addEventListener('click', e => {
+    if (!e.target.closest('nav') && !e.target.closest('#mobileMenu')) closeMenu();
+  });
+</script>
+</body>
+</html>
